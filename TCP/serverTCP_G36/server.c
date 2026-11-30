@@ -1,4 +1,4 @@
-/* serverTCP_nomegruppo.c */
+/* serverTCP_G36.c */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -63,9 +63,7 @@ int main(void) {
             error_handler("accept() failed");
         }
 
-        printf("Client connesso da %s:%d\n",
-               inet_ntoa(client_addr.sin_addr),
-               ntohs(client_addr.sin_port));
+        printf("connesso con il client il cui nome IP: %s\n", inet_ntoa(client_addr.sin_addr));
 
         /* 5. Invia "connessione avvenuta" */
         const char *msg_conn = "connessione avvenuta";
