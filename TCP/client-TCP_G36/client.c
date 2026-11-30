@@ -1,4 +1,4 @@
-/* clientTCP_nomegruppo.c */
+/* clientTCP_G36.c */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -57,8 +57,6 @@ int main(void) {
     if (connect(sock, (struct sockaddr *)&server_addr, sizeof(server_addr)) < 0)
         error_handler("connect() failed");
 
-    /* 4. Visualizza IP dell'host con cui ha stabilito la connessione */
-    printf("connesso con il client il cui nome IP: %s\n", ip_input);
 
     /* 6. Riceve e stampa "connessione avvenuta" */
     memset(buffer, 0, BUFSIZE);
